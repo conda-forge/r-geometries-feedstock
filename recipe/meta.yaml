@@ -3,7 +3,7 @@
 
 package:
   name: r-geometries
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3012a83f31f634ead4477350aa6f922f6f2422871da54237baf444cf99c78492
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
